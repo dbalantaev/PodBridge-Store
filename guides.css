@@ -1,0 +1,20 @@
+body{background:#faf9f4;color:#21211f;font:18px/1.55 'Helvetica Neue',Arial,sans-serif;margin:0}
+main{max-width:680px;margin:auto;padding:20px 6vw 64px}
+nav{display:flex;align-items:center;justify-content:space-between;border-bottom:2px solid;margin-bottom:42px;padding-bottom:16px;font-size:15px}
+nav a:first-child{font-size:22px;letter-spacing:-1px;font-weight:bold;text-decoration:none}
+nav a:first-child:before{content:'◉';color:#db4923;margin-right:8px}
+a{color:inherit;text-underline-offset:4px}
+a:hover{color:#ae3615}
+h1{font-size:clamp(38px,6vw,64px);line-height:1.04;letter-spacing:-.05em;margin:16px 0}
+h2{font-size:28px;line-height:1.1;letter-spacing:-1px;margin-top:38px}
+h3{font-size:19px;margin-bottom:0}
+li{margin:10px 0}
+.eyebrow,.muted{color:#625e59;font:14px/1.55 Menlo,monospace}
+.cta{display:inline-block;background:#20201e;color:white;padding:13px 22px;border-radius:6px;font-weight:bold;text-decoration:none}
+.cta:hover{background:#a83512;color:white}
+aside{border-top:1px solid;padding-top:20px;margin-top:40px}
+nav,footer{display:flex;align-items:center;gap:22px;flex-wrap:wrap}
+nav a:first-child{margin-right:auto;font-size:23px}
+footer{border-top:1px solid #ccc;padding-top:20px;margin-top:40px;font-size:15px}
+main{overflow-wrap:anywhere}
+@media(max-width:760px){nav{gap:14px;font-size:14px}nav a:first-child{font-size:20px}}
