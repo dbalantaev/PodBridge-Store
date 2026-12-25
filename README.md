@@ -18,9 +18,9 @@ what happened. Do not attach music files, private paths, or credentials.
 ## Compatibility
 
 PodBridge requires iOS/iPadOS 17 or later and a supported click-wheel iPod that
-appears in Files. iPod Classic 160 GB (late 2009 / 7th generation) is the only
-profile tested on real hardware for the current release; other profiles are
-experimental. Back up the iPod and begin with one track.
+appears in Files.
+
+PodBridge supports iPod classic (6, 6.5 and 7), iPod video (5 and 5.5), 4th generation iPod including photo, iPod mini (1 and 2) and iPod nano (1 through 4). Back up the iPod and begin with one track.
 
 PodBridge works only with music you are authorized to use. It does not
 distribute music and is not affiliated with Apple.
